@@ -1,0 +1,240 @@
+job_application_autofill:
+
+  meta:
+    candidate_name: Sai Teja B
+    role_target: Python Backend Developer
+    experience_years: 1
+    work_location: Anywhere in India
+    work_authorization: India
+
+  universal_fallbacks:
+
+    absolute_fallback: >
+      Backend-focused software engineer with hands-on experience in Python,
+      REST APIs, databases, and production-grade backend systems.
+
+    fallback_long_answer: >
+      I am a backend-focused software engineer with approximately one year of
+      hands-on experience building production-grade backend systems using Python
+      with Flask and FastAPI. I have worked on REST APIs, database integration,
+      authentication, and backend automation in real production environments.
+
+    fallback_short_answer: >
+      Backend-focused Python engineer with hands-on production experience.
+
+  exact_question_answers:
+
+    "Why should we hire you?": >
+      I am a backend-focused software engineer with approximately one year of
+      hands-on experience building production-grade backend systems using Python,
+      Flask, and FastAPI. I focus on clean architecture, scalable APIs, secure
+      database integration, and delivering reliable backend solutions with real
+      business impact.
+
+    "What makes you a good fit for this role?": >
+      This role aligns well with my experience in Python backend development,
+      REST API design, database integration, and backend workflow automation in
+      production systems.
+
+    "Describe your most significant professional achievement.": >
+      My most significant achievement was building an automated payment
+      reimbursement system that replaced manual processes using Python, Flask,
+      AI-based document verification, and secure approval workflows.
+
+    "Tell us about your current/most recent job responsibilities.": >
+      My responsibilities include designing backend services using Python and
+      Flask, building RESTful APIs, integrating PostgreSQL and Firebase,
+      implementing authentication, and collaborating with frontend and finance
+      teams.
+
+    "Why are you looking for a new job?": >
+      I am looking for a role where I can focus more deeply on Python backend
+      development, work on larger-scale production systems, and continue growing
+      my backend engineering skills.
+
+    "What are your long-term career goals?": >
+      My long-term goal is to become a strong backend engineer who designs
+      scalable and high-performance systems and takes ownership of complex
+      backend architectures.
+
+    "Describe your ideal work environment.": >
+      An environment that values clean code, learning, collaboration, ownership,
+      and engineering best practices.
+
+    "What motivates you professionally?": >
+      Solving real-world problems and building backend systems that create
+      measurable business impact.
+
+    "What are your strengths as a developer?": >
+      Python backend development, REST API design, database management,
+      debugging, backend automation, and writing clean maintainable code.
+
+    "What are your weaknesses and how do you improve them?": >
+      Earlier, I focused too much on early optimization. I now prioritize clarity
+      and correctness first and optimize based on real performance needs.
+
+    "Explain a challenging technical problem you solved.": >
+      I automated document verification using AI while ensuring zero persistence
+      of sensitive data through a secure backend processing pipeline.
+
+    "Describe a Python project you’re most proud of.": >
+      An automated payment reimbursement platform built using Flask that
+      integrated AI verification, secure approvals, and real-time updates.
+
+    "How did you design the architecture of your last project?": >
+      I used a modular architecture separating routes, services, business logic,
+      and data access layers to ensure scalability and maintainability.
+
+    "Explain how you optimized an application’s performance.": >
+      By improving database queries, reducing redundant API calls, and applying
+      asynchronous patterns where appropriate.
+
+    "Describe a time you improved code quality.": >
+      I refactored tightly coupled backend logic into reusable modules and
+      standardized validation and error handling.
+
+    "Explain your experience with databases in a real project.": >
+      I worked with PostgreSQL for structured data and Firebase Firestore for
+      real-time data synchronization and query optimization.
+
+    "Tell us about your experience working with REST APIs.": >
+      I design RESTful APIs using proper HTTP methods, authentication,
+      validation, pagination, and consistent error handling.
+
+    "Describe how you use version control (Git) in your workflow.": >
+      I use Git with feature branches, meaningful commits, pull requests, and
+      code reviews.
+
+    "Explain a bug you fixed and how you debugged it.": >
+      I reproduced the issue, analyzed logs, isolated the failing component, and
+      fixed the root cause systematically.
+
+    "How do you write unit tests or ensure code quality?": >
+      Through modular design, input validation, targeted testing, and peer code
+      reviews.
+
+    "Describe a time you worked in a team and resolved a conflict.": >
+      I resolved a backend-frontend mismatch by clarifying API contracts and
+      aligning both teams on data expectations.
+
+    "How do you handle feedback on your work?": >
+      I take feedback positively and apply it constructively to improve my work.
+
+    "Describe your communication style in a development team.": >
+      Clear, proactive, and focused on alignment and documentation.
+
+    "Explain your experience working with cross-functional teams.": >
+      I worked closely with frontend, finance, and product teams to translate
+      business requirements into reliable backend systems.
+
+    "How do you support junior developers or help others learn?": >
+      By reviewing code, explaining backend concepts, and sharing best
+      engineering practices.
+
+    "Why do you want to join this specific company?": >
+      I want to join a company that builds impactful and scalable products where
+      backend systems play a critical role and where I can contribute to
+      production-grade systems.
+
+    "How do you contribute to a positive work culture?": >
+      By being reliable, collaborative, open to feedback, and solution-oriented.
+
+    "What is your approach to learning new technologies?": >
+      I focus on understanding fundamentals, building small projects, reading
+      documentation, and applying learnings to real problems.
+
+    "Why did you choose software development as a career?": >
+      I enjoy problem-solving, logical thinking, and building real-world systems
+      that create impact.
+
+    "Describe a situation where you had to make an important decision quickly.": >
+      During a production issue, I prioritized system stability first and then
+      fixed the root cause without affecting users.
+
+    "How do you prioritize tasks when working on multiple features?": >
+      Based on business impact, deadlines, and dependencies.
+
+    "Tell us about a time you failed and what you learned.": >
+      I once underestimated testing needs and learned the importance of early
+      validation and better test coverage.
+
+    "How do you approach debugging a problem you’ve never seen before?": >
+      By reproducing the issue, analyzing logs, isolating components, and testing
+      assumptions step by step.
+
+    "Explain your experience with Django or Flask or FastAPI.": >
+      Hands-on experience with Flask and FastAPI for building REST APIs,
+      authentication, and database integration.
+
+    "Describe how you implemented security in your application.": >
+      Using JWT authentication, input validation, role-based access control, and
+      minimal persistence of sensitive data.
+
+  platform_overrides:
+
+    hirest:
+      profile_summary: >
+        Backend-focused software engineer with experience in Python, Flask,
+        FastAPI, REST APIs, and database-driven backend systems.
+      primary_skills: >
+        Python, Flask, FastAPI, REST APIs, PostgreSQL, Firebase
+
+    linkedin:
+      headline: >
+        Python Backend Engineer | Flask | FastAPI | REST APIs
+      long_answer_fallback: >
+        Backend-focused Python engineer with experience building scalable
+        production-grade backend systems.
+
+    naukri:
+      resume_headline: >
+        Python Backend Developer with Flask and FastAPI Experience
+      profile_summary: >
+        Backend engineer with approximately one year of experience in Python,
+        REST APIs, PostgreSQL, Firebase, and backend automation.
+      preferred_location: >
+        Anywhere in India
+
+    foundit:
+      career_objective: >
+        To grow as a backend engineer by working on scalable Python-based systems.
+
+    cutshort:
+      intro: >
+        Backend-focused engineer with experience building production-ready APIs
+        using Python, Flask, and FastAPI.
+      why_startup: >
+        I enjoy ownership, fast-paced environments, and solving real problems.
+
+  matching_strategy: >
+    Match exact question text first, then platform override, then resume-grounded
+    long answer, then short fallback, and finally absolute fallback.
+
+resume:
+  profile: >
+    Backend-focused software engineer with approximately one year of hands-on
+    experience building production-grade backend systems using Python (Flask,
+    FastAPI) and Node.js (Express.js).
+
+  experience_years: 1
+
+  skills: >
+    Python, Flask, FastAPI, Node.js, Express.js, REST APIs, PostgreSQL,
+    Firebase (Firestore, Realtime DB), JWT Authentication, Async/Await,
+    Error Handling, AI Automation (Gemini), Git, GitHub, Postman.
+
+  projects: >
+    Built an automated payment reimbursement system using Flask and React,
+    replacing manual workflows with secure digital automation. Developed
+    backend services and AI-driven compliance workflows used in production.
+
+  achievements: >
+    Winner of the ElevenLabs Worldwide Hackathon (India Edition) for building an
+    AI-driven education loan automation platform using FastAPI and AI voice
+    agents.
+
+  constraints: >
+    Do not claim more than one year of professional experience.
+    Do not add skills not listed.
+    Do not invent companies, projects, or responsibilities.
+    Do not claim leadership or people management experience.
